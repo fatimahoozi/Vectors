@@ -1,0 +1,6 @@
+{
+  "name": "مستكشف المتجهات والرسوم البيانية",
+  "description": "تطبيق تعليمي تفاعلي للطلاب لرسم الإحداثيات، تحليل المتجهات، وحساب المحصلة والمركبات الأفقية والرأسية مع الشرح بالتفصيل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
